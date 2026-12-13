@@ -26,6 +26,7 @@ var mobileShop = angular
 							templateUrl: "Templates/home.html",
 							controller: "mobiles"
 						})
+						.otherwise({redirectTo: "/home"})
 				})
 /*
 				
@@ -58,17 +59,12 @@ var mobileShop = angular
 					
 					
 
-					$scope.setSelected = function(){
-						$scope.setSelected = function() {
-					        $scope.selected = this.mobile;       
-					        //return $scope.selected
-					        //alert($scope.showDetails);
-					        $scope.tempModel1 =$scope.tempModel;
-					        $scope.tempBrand1 =$scope.tempBrand;
-						    $scope.showDetails = false;
-					        
-					    };
-					};
+					$scope.setSelected = function() {
+				        $scope.selected = this.mobile;
+				        $scope.tempModel1 =$scope.tempModel;
+				        $scope.tempBrand1 =$scope.tempBrand;
+					    $scope.showDetails = false;
+				    };
 					//$scope.addBrand = "";
 					$scope.save = function(){
 						$scope.mobiles.push({

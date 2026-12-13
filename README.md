@@ -10,6 +10,6 @@ Start SimpleHTTPServer
 In the terminal
 
 $ cd yourAngularApp
-~/yourAngularApp $ python -m SimpleHTTPServer
+~/yourAngularApp $ python3 -m http.server 8000
 
 Now, go to localhost:8000 in your browser and the page will show

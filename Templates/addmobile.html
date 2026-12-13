@@ -41,7 +41,7 @@
 					</div>	
 					<div class="col-sm-offset-9 col-sm-3">		   
 						<a href="#/home"><button  class="form-control" ng-click="back()">Back</button></a>
-						<input class="form-control" type="submit"  value="Save" ng-disabled="!(checkModel&&checkYear())"/>
+						<input class="form-control" type="submit"  value="Save" ng-disabled="!(checkModel() && checkYear())"/>
 					</div>
 				</form>
 			</div>
