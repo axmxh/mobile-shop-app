@@ -15,7 +15,8 @@ var mobiles = [
 				
 var mobileShop = angular
 				.module("shopModule", ["ngRoute"])
-				.config(function($routeProvider){
+				.config(function($routeProvider, $locationProvider){
+					$locationProvider.hashPrefix("");
 					$routeProvider		
 						.when("/addmobile",{
 							templateUrl: "Templates/addmobile.html",
